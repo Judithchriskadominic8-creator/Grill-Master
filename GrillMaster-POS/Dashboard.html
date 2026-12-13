@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Page Title</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+     <header>
+<div class="navbar">
+    <div class="logo">
+        <img src="Grill master image.png" alt="Logo">
+    </div>
+
+
+
+            <h1 class="boom"><center>GrillMaster</center></h1>
+
+
+    <nav >
+        <ul>
+             <li><a href="Dashboard.html">Dashboard</a></li>
+            <li><a href="pos.html">POS</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="customers.html">Customers</a></li>
+            <li><a href="orders.html">Orders</a></li>
+        </ul>
+    </nav>
+</div>
+
+</div>
+    </header>
+
+
+
+    <main class="container">
+    <h2>Dashboard</h2>
+
+    <!--- 4 Cards--->
+    <div class="cards">
+      <div class="card"><h3>Total Customers</h3><p id="dashCustomers">0</p></div>
+      <div class="card"><h3>Total Orders</h3><p id="dashOrders">0</p></div>
+      <div class="card"><h3>Today's Orders</h3><p id="dashToday">0</p></div>
+      <div class="card"><h3>Total Revenue</h3><p id="dashRevenue">Rs. 0</p></div>
+    </div>
+
+
+
+    <!--- For Recent Orders --->
+    <h3>Recent Orders</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Order ID</th>
+          <th>Items</th>
+          <th>Total</th>
+          <th>Date & Time</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="dashOrderTable"></tbody>
+    </table>
+
+     <!---Did the styling here using the Inline CSS--->
+    <p id="dashNoOrders" style="text-align:center; margin-top:15px; display:none;">No orders yet. Go to POS!</p>
+
+
+
+    <div style="margin-top:20px; text-align:center;">
+      <button class="btn-add" onclick="window.location.href='pos.html'">+ New Order</button>
+      <button class="btn-add" onclick="window.location.href='customers.html'">View Customers</button>
+    </div>
+  </main>
+  
+
+
+
+
+
+
+    
+</body>
+</html>

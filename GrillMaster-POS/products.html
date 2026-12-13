@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Page Title</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+     <header>
+<div class="navbar">
+    <div class="logo">
+        <img src="Grill master image.png" alt="Logo">
+    </div>
+            <h1 class="boom"><center>GrillMaster</center></h1>
+    <nav >
+        <ul>
+             <li><a href="Dashboard.html">Dashboard</a></li>
+            <li><a href="pos.html">POS</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="customers.html">Customers</a></li>
+            <li><a href="orders.html">Orders</a></li>
+        </ul>
+    </nav>
+</div>
+
+</div>
+    </header>
+
+
+
+<div class="prod-container">
+  <h2>🍔 Products Management</h2>
+  <h3>Total Products: <span id="totalCount">0</span></h3>
+
+
+
+  <!-- Adding FORM -->
+  <div class="add-form">
+    <input type="text" id="pName" placeholder="Product Name - ex: BBQ Burger">
+    <select id="pCat">
+      <option value="burger">Burger</option>
+      <option value="fries">Fries</option>
+      <option value="drink">Drink</option>
+    </select>
+    <input type="number" id="pPrice" placeholder="Price - ex: 1250">
+    <input type="number" id="pStock" placeholder="Stock - ex: 25">
+    <button class="add-btn" onclick="addProduct()">+ Add Product</button>
+  </div>
+
+  
+  <input type="text" id="search" class="search-box" placeholder="🔍 Search product..." onkeyup="renderProducts()">
+
+  <div>
+    <button class="cat-btn active" onclick="setFilter('all', this)">All</button>
+    <button class="cat-btn" onclick="setFilter('burger', this)">Burgers</button>
+    <button class="cat-btn" onclick="setFilter('fries', this)">Fries</button>
+    <button class="cat-btn" onclick="setFilter('drink', this)">Drinks</button>
+  </div>
+  <br>
+
+  <!-- TABLE -->
+  <table class="prod-table">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Category</th>
+        <th>Price</th>
+        <th>Stock</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="productTable">
+      <!-- Products will come here from JS -->
+    </tbody>
+  </table>
+</div>
+
+<script src="style.js"></script>
+
+
+
+  
+
+
+    
+</body>
+</html>

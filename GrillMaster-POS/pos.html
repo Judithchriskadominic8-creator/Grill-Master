@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>GrillMaster POS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+ <header>
+<div class="navbar">
+    <div class="logo">
+        <img src="Grill master image.png" alt="Logo">
+    </div>
+            <h1 class="boom"><center>GrillMaster</center></h1>
+    <nav >
+        <ul>
+             <li><a href="Dashboard.html">Dashboard</a></li>
+            <li><a href="pos.html">POS</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="customers.html">Customers</a></li>
+            <li><a href="orders.html">Orders</a></li>
+        </ul>
+    </nav>
+</div>
+
+</div>
+    </header>
+
+
+
+  <div class="pos-main">
+
+    <div class="pos-left">
+      <h3>Category</h3>
+      <button class="cat-btn" onclick="showProducts('burger')">🍔 Burgers</button>
+      <button class="cat-btn" onclick="showProducts('fries')">🍟 Fries</button>
+      <button class="cat-btn" onclick="showProducts('drink')">🥤 Drinks</button>
+    </div><br><br>
+
+    
+<h2 id="menuTitle">👆 Select a Category</h2>
+
+
+<div class="food-grid">
+</div>
+
+    <!---Adding products with there images-->
+    <div class="pos-middle">
+    
+      <div class="food-grid">
+
+
+
+         <!---burgers-->
+
+        <div class="food-card" data-category="burger">
+          <h4>BBQ Burger</h4><p>Rs. 1250</p>
+          <button onclick="addToBill('BBQ Burger', 1250)">Add +</button>
+           <img src="BBQ Buger image.jpg" alt="BBQ Burger">
+        </div>
+
+        <div class="food-card" data-category="burger">
+          <h4>Double Cheeseburger</h4><p>Rs. 1450</p>
+          <button onclick="addToBill('Double Cheeseburger', 1450)">Add +</button>
+         <img src="Double chees Burger image.webp" alt="Double Cheeseburger">
+        </div>
+
+        <div class="food-card" data-category="burger">
+          <h4>Avocado Burger</h4><p>Rs. 1350</p>
+          <button onclick="addToBill('Avocado Burger', 1350)">Add +</button>
+          <img src="Avacado Burger image.webp" alt="Avocado Burger"> 
+
+        </div>
+
+        <div class="food-card" data-category="burger">
+          <h4>Veggie Burger</h4><p>Rs. 890</p>
+          <button onclick="addToBill('Veggie Burger', 890)">Add +</button>
+        <img src="Vegeeie Burger image.webp" alt="Veggie Burger">
+        </div>
+
+        <div class="food-card" data-category="burger">
+          <h4>Teriyaki Burger</h4><p>Rs. 1290</p>
+          <button onclick="addToBill('Teriyaki Burger', 1290)">Add +</button>
+        <img src="Teriyaki Burger image.webp" alt="Teriyaki Burger">
+        </div>
+
+        <div class="food-card" data-category="burger">
+          <h4>Fish Burger</h4><p>Rs. 1190</p>
+          <button onclick="addToBill('Fish Burger', 1190)">Add +</button>
+         <img src="Fish Burger image.webp" alt="Fish Burger">
+        </div>
+
+        <div class="food-card" data-category="burger">
+          <h4>Patty Melt</h4><p>Rs. 1390</p>
+          <button onclick="addToBill('Patty Melt', 1390)">Add +</button>
+                 <img src="Patty MElt BUrger image.webp" alt="Patty Melt">
+        </div>
+
+        <div class="food-card" data-category="burger">
+          <h4>Hamburger</h4><p>Rs. 950</p>
+          <button onclick="addToBill('Hamburger', 950)">Add +</button>
+                 <img src="Ham Burger image.webp" alt="Hamburger">
+        </div>
+
+        <div class="food-card" data-category="burger">
+          <h4>Bacon Burger</h4><p>Rs. 1490</p>
+          <button onclick="addToBill('Bacon Burger', 1490)">Add +</button>
+        <img src="Bacon Burger image.webp" alt="Bacon Burger">
+        </div>
+
+        <div class="food-card" data-category="burger">
+          <h4>Chicken Burger</h4><p>Rs. 450</p>
+          <button onclick="addToBill('Chicken Burger', 450)">Add +</button>
+          <img src="chicken Burger image.webp" alt="Chicken Burger">
+        </div>
+
+      </div>
+    </div>
+
+
+
+         <!---Fries-->
+
+    <div class="pos-middle">
+      <div class="food-grid">
+
+<div class="food-card" data-category="fries">
+  <h4>Green Bean Fries</h4><p>Rs. 750</p>
+  <button onclick="addToBill('Green Bean Fries', 750)">Add +</button>
+  <img src="Green beans fries image.webp" alt="Green Bean Fries">
+</div>
+
+<div class="food-card" data-category="fries">
+  <h4>Sweet Potato Fries</h4><p>Rs. 800</p>
+  <button onclick="addToBill('Sweet Potato Fries', 800)">Add +</button>
+  <img src="sweet potato fries image.webp" alt="Sweet Potato Fries">
+</div>
+
+<div class="food-card" data-category="fries">
+  <h4>Onion Fries</h4><p>Rs. 750</p>
+  <button onclick="addToBill('Onion Fries', 750)">Add +</button>
+  <img src="Onion fries image.jpg" alt="Onion Fries">
+</div>
+
+<div class="food-card" data-category="fries">
+  <h4>French Fries</h4><p>Rs. 750</p>
+  <button onclick="addToBill('French Fries', 750)">Add +</button>
+  <img src="French fries image.webp" alt="French Fries">
+</div>
+
+<div class="food-card" data-category="fries">
+  <h4>Tomato Sauce</h4>
+  <button onclick="addToBill('Free Tomato Sauce', 0)">Add</button>
+  <img src="tomato sause image.webp" alt="Tomato Sauce">
+</div>
+</div>
+</div>
+
+
+    <!---Drinks--->
+
+    <div class="pos-middle">
+      <div class="food-grid">
+<div class="food-card" data-category="drink">
+  <h4>Coca-Cola</h4><p>Rs. 350</p>
+  <button onclick="addToBill('Coca-Cola', 350)">Add +</button>
+  <img src="coca-cola image.webp" alt="Coca-Cola">
+</div>
+
+<div class="food-card" data-category="drink">
+  <h4>Sprite</h4><p>Rs. 350</p>
+  <button onclick="addToBill('Sprite', 350)">Add +</button>
+  <img src="sprite image.webp" alt="Sprite">   
+</div>
+
+<div class="food-card" data-category="drink">
+  <h4>Chocolate Milkshake</h4><p>Rs. 850</p>
+  <button onclick="addToBill('Chocolate Milkshake', 850)">Add +</button>
+  <img src="choclate milk shake image.webp" alt="Chocolate Milkshake">
+</div>
+
+<div class="food-card" data-category="drink">
+  <h4>Vanilla Milkshake</h4><p>Rs. 800</p>
+  <button onclick="addToBill('Vanilla Milkshake', 800)">Add +</button>
+  <img src="vanila milk shake image.webp" alt="Vanilla Milkshake">
+</div>
+
+<div class="food-card" data-category="drink">
+  <h4>Oreo Milkshake</h4><p>Rs. 900</p>
+  <button onclick="addToBill('Oreo Milkshake', 900)">Add +</button>
+  <img src="oreo milk shake image.webp" alt="Oreo Milkshake">
+</div>
+
+<div class="food-card" data-category="drink">
+  <h4>Mango Juice</h4><p>Rs. 650</p>
+  <button onclick="addToBill('Mango Juice', 650)">Add +</button>
+  <img src="Mango juice imge.webp" alt="Mango Juice">  
+</div>
+
+<div class="food-card" data-category="drink">
+  <h4>Iced Coffee</h4><p>Rs. 640</p>
+  <button onclick="addToBill('Iced Coffee', 640)">Add +</button>
+  <img src="Iced cofee image.jpg" alt="Iced Coffee">
+</div>
+
+<div class="food-card" data-category="drink">
+  <h4>Bottled Water</h4><p>Rs. 200</p>
+  <button onclick="addToBill('Bottled Water', 200)">Add +</button>
+  <img src="water bottle image.jpg" alt="Bottled Water">
+</div>
+</div>
+</div>
+
+
+
+
+<div class="pos-left">
+  <h3>Bill</h3>
+  <div id="billItems"><p>No items yet...</p></div>
+  <hr>
+
+
+      <!---Adding customers needs-->
+
+
+  <h3>Total: Rs. <span id="total">0</span></h3>
+  <button class="pay-btn" onclick="payNow()">Pay By Cash</button>
+  <button class="pay-btn" onclick="clearBill()" style="background:grey;">Clear Bill</button>
+</div>
+
+      
+
+
+<script src="style.js"></script>
+</body>
+</html>

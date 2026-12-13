@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Page Title</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+     <header>
+<div class="navbar">
+    <div class="logo">
+        <img src="Grill master image.png" alt="Logo">
+    </div>
+            <h1 class="boom"><center>GrillMaster</center></h1>
+    <nav >
+        <ul>
+             <li><a href="Dashboard.html">Dashboard</a></li>
+            <li><a href="pos.html">POS</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="customers.html">Customers</a></li>
+            <li><a href="orders.html">Orders</a></li>
+        </ul>
+    </nav>
+</div>
+
+</div>
+
+
+
+  <!-- ===== MAIN PAGE ===== -->
+  <main class="container">
+
+
+
+    <!-- Title + Search + Add Button -->
+
+    <div class="top-row">
+      <h2>Customers</h2>
+      <div class="top-actions">
+        <input type="text" class="search" id="searchInput" placeholder="Search by name, phone..." onkeyup="searchCustomer()">
+        <button class="btn-add" onclick="openAddForm()">+ Add Customer</button>
+      </div>
+    </div>
+
+    <!--3 Cards for  Total Customers,New Today,Total Revenue -->
+
+
+    <div class="cards">
+      <div class="card"><h3>Total Customers</h3><p id="totalCount">3</p></div>
+      <div class="card"><h3>New Today</h3><p>5</p></div>
+      <div class="card"><h3>Total Revenue</h3><p id="totalRevenue">Rs. 45,700</p></div>
+    </div>
+
+
+
+    <!-- Customers Table -->
+    <table>
+      <thead>
+        <tr>
+          <th>Customer ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Phone</th>
+          <th>Total Spent</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="customerTable">
+        <tr>
+          <td>C001</td>
+          <td>Nimal Perera</td>
+          <td>nimal@gmail.com</td>
+          <td>077-1234567</td>
+          <td>15500</td>
+          <td>
+
+            <!-- Edit and Delete buttons -->
+            <button class="btn-edit" onclick="editCustomer(this)">Edit</button>
+            <button class="btn-delete" onclick="deleteCustomer(this)">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>C002</td>
+          <td>udari Fernando</td>
+          <td>udari@gmail.com</td>
+          <td>071-7654321</td>
+          <td>8200</td>
+          <td>
+            <button class="btn-edit" onclick="editCustomer(this)">Edit</button>
+            <button class="btn-delete" onclick="deleteCustomer(this)">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>C003</td>
+          <td>Akshith christ</td>
+          <td>christ@gmail.com</td>
+          <td>076-9876543</td>
+          <td>22000</td>
+          <td>
+            <button class="btn-edit" onclick="editCustomer(this)">Edit</button>
+            <button class="btn-delete" onclick="deleteCustomer(this)">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+  </main>
+
+  <!-- POPUP FORM FOR IF WE CLICK THE  ADD / EDIT BUTTON  -->
+
+  <div id="formPopup" class="popup">
+    <div class="popup-box">
+      <h2 id="formTitle">Add Customer</h2>
+      <input type="text" id="custId" placeholder="Customer ID - ex: C004">
+      <input type="text" id="custName" placeholder="Name - ex: Hirun Perera">
+      <input type="email" id="custEmail" placeholder="Email">
+      <input type="text" id="custPhone" placeholder="Phone - ex: 077-1234567">
+      <input type="number" id="custSpent" placeholder="Total Spent - ex: 5000">
+      <div class="popup-btns">
+        <button class="btn-save" onclick="saveCustomer()">Save</button>
+        <button class="btn-cancel" onclick="closeForm()">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+
+  <script src="style.js"></script>
+</body>
+</html>
+ 
+      
